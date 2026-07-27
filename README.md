@@ -1,2 +1,2 @@
 # ovnsystems-anti-aimglitch
-Ovn Systems Anti Aim Glitch — يمنع استغلالات Aim Glitch بكفاءة عالية لضمان تجربة لعب عادلة ومستقرة داخل سيرفرك.
+ هو سكربت مصمم لاكتشاف ومنع التخريم داخل سيرفرات فايف ام ، مما يوفر تجربة لعب عادلة لجميع اللاعبين. Ovn Systems Anti Aim Glitch
